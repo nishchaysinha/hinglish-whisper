@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Model checkpoints (large files)
+whisper_*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Audio files (generated/test)
+augmentation_preview/
+*.wav
+*.mp3
+*.flac
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+wandb/
+
+# HuggingFace cache
+.cache/
+~/.cache/huggingface/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
